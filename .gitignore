@@ -1,0 +1,24 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments & packaging
+.venv/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Safety guard: never commit internal documents, PDFs, ROOT files, or patches
+*.pdf
+*.root
+*unpublished*
+*.bundle
+*.patch
