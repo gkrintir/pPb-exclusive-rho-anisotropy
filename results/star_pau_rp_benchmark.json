@@ -1,7 +1,67 @@
 {
-  "STAR_pAu_RP_frac_gammaAu_p": 0.9998010355567664,
-  "STAR_pAu_RP_frac_gammap_Au": 0.00019896444323353976,
-  "STAR_pAu_RP_A_phys_pred": 0.016706479904110078,
-  "STAR_pAu_RP_A_phys_published": -0.005,
-  "STAR_pAu_RP_A_phys_published_err": 0.015
+  "meta": {
+    "validation_status": "contextual_exploratory_only_unpublished_run15_rp_aperture",
+    "sqrt_snn_GeV": 200.0,
+    "mass_window_GeV": [
+      0.65,
+      0.9
+    ],
+    "star_tpc_cuts": "|eta_pi| < 1.0, pT_pi > 0.10 GeV (STAR Sci. Adv. 9 (2023) p. 30)",
+    "b_rho_p_GeV_inv2": 10.9,
+    "n_mc": 800000,
+    "star_published_q_lt_0.06GeV": {
+      "A2": -0.005,
+      "stat": 0.012,
+      "syst": 0.009
+    },
+    "star_starlight_note_q_lt_0.10GeV": {
+      "frac_gammaAu_p_quoted": 0.91,
+      "frac_gammap_Au_quoted": 0.09
+    }
+  },
+  "untagged_coherent_tpc_q_lt_0.060_GeV": {
+    "phase_space_nonempty": true,
+    "n_mc_selected_ch1": 16040,
+    "n_mc_selected_ch2": 20282,
+    "frac_gammaAu_p": 0.4416035058446605,
+    "frac_gammap_Au": 0.5583964941553395,
+    "A2_lab_moment": 0.01138160034310441,
+    "err_A2_lab_moment": 0.007408484579849416
+  },
+  "untagged_coherent_tpc_q_lt_0.100_GeV": {
+    "phase_space_nonempty": true,
+    "n_mc_selected_ch1": 42246,
+    "n_mc_selected_ch2": 28708,
+    "frac_gammaAu_p": 0.5953977531197016,
+    "frac_gammap_Au": 0.4046022468802984,
+    "A2_lab_moment": 0.021743070227138887,
+    "err_A2_lab_moment": 0.0053074730349672965
+  },
+  "parametric_low_pt_rp_0.03_to_0.45_q_lt_0.060_GeV": {
+    "phase_space_nonempty": true,
+    "n_mc_selected_ch1": 12071,
+    "n_mc_selected_ch2": 1994,
+    "frac_gammaAu_p": 0.8582285957940368,
+    "frac_gammap_Au": 0.14177140420596332,
+    "A2_lab_moment": -0.034798556428880724,
+    "err_A2_lab_moment": 0.011877572247835191
+  },
+  "parametric_low_pt_rp_0.03_to_0.45_q_lt_0.100_GeV": {
+    "phase_space_nonempty": true,
+    "n_mc_selected_ch1": 38158,
+    "n_mc_selected_ch2": 3462,
+    "frac_gammaAu_p": 0.916818177549581,
+    "frac_gammap_Au": 0.08318182245041901,
+    "A2_lab_moment": 0.0013150759514403195,
+    "err_A2_lab_moment": 0.0069225341248516795
+  },
+  "high_pt_rp_gt_0.150_q_lt_0.060_GeV_disjoint_check": {
+    "phase_space_nonempty": false,
+    "n_mc_selected_ch1": 0,
+    "n_mc_selected_ch2": 0,
+    "frac_gammaAu_p": null,
+    "frac_gammap_Au": null,
+    "A2_lab_moment": null,
+    "err_A2_lab_moment": null
+  }
 }
